@@ -1,0 +1,16 @@
+{
+	"name": "df-dheerajproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0ff86691-fc0e-4e04-b512-a4920642dece",
+		"tenantId": "ee6503b4-2c35-421c-9674-8cf13b2e8a9b"
+	}
+}
